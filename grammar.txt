@@ -1,0 +1,20 @@
+# Direct left recursion examples
+A->Aa|Ab|c|d
+
+E->E+T|T
+
+T->T*F|F
+
+S->Sa|Sb|c|d|e
+
+# Indirect left recursion examples
+S->x|y
+A->Sa|Bf|m
+B->Ab|Sc|n
+
+S->Aa|b
+A->Ac|Sd|e
+
+A->BC|a
+B->CA|b
+C->AB|c
